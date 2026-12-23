@@ -274,8 +274,9 @@ def draw():
     c.polygon([(420, 560), (580, 560), (590, 640), (410, 640)], (255, 252, 240))
     c.line(420, 560, 388, 820, 5, INK)
     c.line(580, 560, 612, 820, 5, INK)
-    c.circle(500, 700, 30, RED)                      # apron pocket heart-ish
-    c.polygon([(500, 742), (462, 694), (538, 694)], RED)
+    c.circle(482, 696, 19, RED)                      # apron heart
+    c.circle(518, 696, 19, RED)
+    c.polygon([(464, 704), (536, 704), (500, 752)], RED)
     # flour paw prints on apron
     for (x, y) in [(448, 640), (556, 756)]:
         c.ellipse(x, y, 13, 10, (226, 214, 196))
@@ -342,7 +343,7 @@ def draw():
     for px in (282, 300, 318, 682, 700, 718):
         c.line(px, 722, px, 738, 4, INK)
     # gingerbread men waiting their turn (left)
-    for gx in (120, 196):
+    for gx in (196, 262):
         c.circle(gx, 700, 22, GING)
         c.ellipse(gx, 756, 26, 36, GING)
         c.line(gx - 24, 736, gx + 24, 736, 16, GING)
@@ -358,6 +359,8 @@ def draw():
         c.rect(x - 17, 748, 34, 38, col)
         c.ellipse(x, 748, 19, 9, SNOW)
         c.circle(x, 736, 7, RED)
+    c.rect(748, 800, 208, 176, WOOD)                 # dome sits on the counter
+    c.rect(748, 800, 208, 26, WOOD_L)
     # flour sack + spilled flour (far left)
     c.polygon([(66, 792), (78, 700), (150, 700), (162, 792)], (232, 220, 196))
     c.line(78, 700, 150, 700, 6, INK)
@@ -387,9 +390,6 @@ def draw():
     c.circle(496, 968, 11, GOLD)
     c.text(483, 940, "TIPS", 20, INK)
 
-    # warm vignette corners
-    for (x, y) in [(0, 0), (SIZE, 0), (0, SIZE), (SIZE, SIZE)]:
-        c.circle(x, y, 90, (240, 210, 170))
     return c
 
 
